@@ -1,6 +1,8 @@
 # Netgear-Password-Constructinator
 Generates default wifi passwords for Netgear routers
+
 Written by: Squ1rr3l
+
 Twitter: redsquirrel_7
 
 # Introduciton
